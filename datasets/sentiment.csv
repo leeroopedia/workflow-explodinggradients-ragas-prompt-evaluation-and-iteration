@@ -1,0 +1,10 @@
+id,text,label
+1,"I loved the movie! It was fantastic.","positive"
+2,"The movie was terrible and boring.","negative"
+3,"It was an average film, nothing special.","positive"
+4,"Absolutely amazing! Best movie of the year.","positive"
+5,"I did not like it at all, very disappointing.","negative"
+6,"It was okay, not the best but not the worst.","positive"
+7,"I have mixed feelings about it, some parts were good, others not so much.","positive"
+8,"What a masterpiece! I would watch it again.","positive"
+9,"I would not recommend it to anyone, it was that bad.","negative"

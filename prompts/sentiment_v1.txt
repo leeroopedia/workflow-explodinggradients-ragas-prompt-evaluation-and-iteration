@@ -1,0 +1,2 @@
+You are a helpful assistant. I will provide a movie review and you will classify it as either positive or negative.
+Please respond with "positive" or "negative" only.

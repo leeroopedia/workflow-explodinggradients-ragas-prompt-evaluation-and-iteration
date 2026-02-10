@@ -1,0 +1,25 @@
+# Default configuration for prompt evaluation experiments
+#
+# Customize these values for your evaluation task.
+
+# LLM settings
+llm:
+  model: "gpt-4o"
+  provider: "openai"
+  # Set response_format to {"type": "json_object"} for structured output
+  response_format: null
+
+# Dataset settings
+dataset:
+  name: "eval_dataset"
+  backend: "local/csv"
+  input_field: "text"     # Column name containing input text
+
+# Experiment settings
+experiment:
+  output_dir: "experiments"
+
+# Prompt files (relative to project root)
+prompts:
+  baseline: "prompts/v1_baseline.txt"
+  improved: "prompts/v2_improved.txt"

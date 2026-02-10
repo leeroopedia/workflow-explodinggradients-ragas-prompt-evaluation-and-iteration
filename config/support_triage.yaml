@@ -1,0 +1,39 @@
+# Configuration for the support triage classification example
+#
+# This example evaluates prompts that classify customer support tickets
+# into labels and priority levels.
+
+# LLM settings
+llm:
+  model: "gpt-4o"
+  provider: "openai"
+  response_format:
+    type: "json_object"
+
+# Dataset settings
+dataset:
+  name: "support_triage"
+  backend: "local/csv"
+  path: "datasets/support_triage.csv"
+  input_field: "text"
+  required_columns:
+    - "id"
+    - "text"
+    - "labels"
+    - "priority"
+
+# Experiment settings
+experiment:
+  output_dir: "experiments"
+
+# Prompt files
+prompts:
+  baseline: "prompts/support_triage_v1.txt"
+  improved: "prompts/support_triage_v2_fewshot.txt"
+
+# Metrics for this task
+metrics:
+  - name: "labels_exact_match"
+    type: "classification"
+  - name: "priority_accuracy"
+    type: "classification"
